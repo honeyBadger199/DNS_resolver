@@ -33,3 +33,6 @@ make run ARGS=<domain-name>
 ```bash
 make run ARGS=google.com
 ```
+[Building and scaling Dns Resolver Infinitely] (https://www.youtube.com/watch?v=g_gKI2HCElk&t=1s)
+[Building DNS resolver in golang] (https://timothya.com/blog/dns/)
+Useful Links:-
